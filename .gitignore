@@ -1,0 +1,17 @@
+# Secret credentials
+# This is the most important line in this file.
+.env
+
+# Python virtual environment
+venv/
+
+# Large data folder
+# The user will download this themselves using the script.
+data/
+
+# Python cache files
+__pycache__/
+
+# Editor and OS-specific files
+.vscode/
+.idea/
